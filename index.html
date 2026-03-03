@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenClaw 速看：半成品还是未来？</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#121a31;
+      --text:#eaf0ff;
+      --muted:#9fb0d4;
+      --good:#49dcb1;
+      --warn:#ffd166;
+      --bad:#ff6b6b;
+      --line:#2a3966;
+      --accent:#7aa2ff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Noto Sans SC",sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 500px at 10% -20%, #2f4a9c55, transparent 60%),
+        radial-gradient(900px 480px at 100% 0%, #5f2f9c44, transparent 50%),
+        var(--bg);
+      min-height:100vh;
+    }
+    .wrap{max-width:980px;margin:0 auto;padding:28px 18px 60px;}
+    .badge{
+      display:inline-flex;gap:8px;align-items:center;
+      border:1px solid var(--line);color:var(--muted);
+      padding:6px 10px;border-radius:999px;font-size:12px;background:#0f1730;
+    }
+    h1{
+      margin:14px 0 8px;font-size:34px;line-height:1.2;
+      font-family:"ZCOOL XiaoWei",serif;font-weight:400;
+      letter-spacing:.5px;
+    }
+    .sub{color:var(--muted);margin-bottom:20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+    .card{
+      background:linear-gradient(180deg,#152042,#111936);
+      border:1px solid var(--line);
+      border-radius:16px;padding:14px 14px 12px;
+      box-shadow:0 10px 26px #00000033;
+    }
+    .card h3{margin:0 0 8px;font-size:16px}
+    .k{font-size:12px;color:var(--muted);margin-bottom:6px}
+    .v{font-size:14px;line-height:1.55}
+    .good{color:var(--good)} .warn{color:var(--warn)} .bad{color:var(--bad)}
+    .section{margin-top:18px}
+    .quote{
+      border-left:3px solid var(--accent);
+      background:#0f1730;border-radius:10px;padding:12px 12px 12px 14px;
+      color:#d7e3ff;line-height:1.65
+    }
+    ul{margin:10px 0 0 18px;color:#d7e3ff;line-height:1.7}
+    .footer{margin-top:18px;color:var(--muted);font-size:13px}
+    a{color:#9ec1ff}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">BV1ygAfzhEsK · 评论区速看页</div>
+    <h1>爆款 AI Agent，到底有没有用？</h1>
+    <div class="sub">先尊重“半成品踩坑”的真实感受，再看它到底值不值得继续折腾。</div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="k">UP 主实测（10小时）</div>
+        <h3>结论：<span class="warn">能跑，但当前不好用</span></h3>
+        <div class="v">大量功能靠外部辅助兜底，技能稳定性和自动化连续性都不够，国内使用链路也不顺滑。</div>
+      </div>
+      <div class="card">
+        <div class="k">用户痛点</div>
+        <h3>不是不会用，是<span class="bad">投入产出比低</span></h3>
+        <div class="v">权限给少了残废，给多了心慌；Token 消耗快，折腾成本高，最终“像在修车”。</div>
+      </div>
+      <div class="card">
+        <div class="k">客观看法</div>
+        <h3>形态创新<span class="good">✓</span>，工程成熟度<span class="bad">✗</span></h3>
+        <div class="v">方向是对的，但底层稳定性、上下文安全、技能质量控制还在补课阶段。</div>
+      </div>
+    </div>
+
+    <div class="section quote">
+      你说“半成品、bug多、没实用性”，这不是唱衰，是典型的<strong>一线使用者反馈</strong>。<br>
+      用一句话概括：<strong>现在它更像“可展示的未来”，还不是“默认可依赖的生产工具”。</strong>
+    </div>
+
+    <div class="section card">
+      <div class="k">给评论区的理性建议（可直接复制）</div>
+      <ul>
+        <li>轻任务（定时提醒/简单自动化）先用更轻方案，别一上来全栈 Agent。</li>
+        <li>先跑低风险场景，再决定要不要开高权限（屏幕/摄像头/麦克风）。</li>
+        <li>预算先小流量压测，别直接旗舰模型硬怼。</li>
+        <li>把它当“实验台”不是“保姆”，心态会舒服很多。</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      数据来源：视频字幕与评论语境整理（非官方文档）。
+      <br/>视频：<a href="https://www.bilibili.com/video/BV1ygAfzhEsK" target="_blank">https://www.bilibili.com/video/BV1ygAfzhEsK</a>
+    </div>
+  </div>
+</body>
+</html>
